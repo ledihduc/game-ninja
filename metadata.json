@@ -1,0 +1,6 @@
+{
+  "name": "Ninja Phục Vụ Ramen - Exergaming AI",
+  "description": "Game thể dục tương tác nhận diện tư thế thời gian thực bằng Camera AI với các động tác Squat, Bật Nhảy và Đấm liên tục.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
